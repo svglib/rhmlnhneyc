@@ -1,0 +1,23 @@
+{
+  "name": "rhmlnhneyc",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "module": "index.ts",
+  "types": "index.d.ts",
+  "files": [
+    "icons",
+    "index.ts",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "description": ""
+}
